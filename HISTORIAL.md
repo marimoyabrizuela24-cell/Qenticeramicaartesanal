@@ -35,3 +35,19 @@
 
 **Pendientes:**
 - Ninguno.
+
+## 2026-12-03 (4)
+
+**Qué se pidió:** crear una página web llamada "Espacio Qenti" para mostrar los productos y servicios de cerámica (intensivos, cumpleaños), usando las imágenes y descripciones del Word productos de cerámica.docx.
+
+**Qué se hizo:**
+- Se leyó el Word productos de cerámica.docx (3 productos) y se extrajeron sus imágenes a img/ (porta-sahumerios.jpg, porta-espiral.jpg, organizador.jpg).
+- Se creó el sitio estático: index.html, styles.css, script.js.
+- Contenido: portada con nombre "Espacio Qenti", grilla de 3 productos (porta sahumerios, porta espiral, organizador) con imagen y descripción tomadas del Word, sección de servicios (Intensivos de cerámica y Cumpleaños de cerámica) con detalles y botón de consulta, sección "Sobre el espacio" y contacto (WhatsApp/Instagram).
+- Diseño responsive (escritorio y celular) con paleta cálida/tierra; menú móvil; los botones de consulta prellenan el mensaje de WhatsApp con el servicio elegido.
+- Se actualizó README.md (estructura, productos/servicios, cómo ver la página, historial).
+
+**Pendientes:**
+- Reemplazar el número de WhatsApp (5491100000000) y el usuario de Instagram (@espacioqenti) por los reales en index.html y script.js.
+- Agregar más productos/fotos y ajustar textos/precios si el usuario lo indica.
+- Subir estos cambios al repositorio cuando se confirme (no se hizo push en este paso).
